@@ -16,6 +16,9 @@ app.innerHTML = `
       <button id="reponse3">Londres</button>
 
       <p id="resultat"></p>
+
+     <button id="recommencer">Recommencer</button>
+
     </section>
   </main>
 `;
@@ -26,7 +29,9 @@ const boutonReponse1 = document.querySelector("#reponse1");
 const boutonReponse2 = document.querySelector("#reponse2");
 const boutonReponse3 = document.querySelector("#reponse3");
 
+
 const resultat = document.querySelector("#resultat");
+const boutonRecommencer = document.querySelector("#recommencer");
 
 
 function verifierReponse(reponseChoisie) {
@@ -50,3 +55,6 @@ boutonReponse3.addEventListener("click", function () {
   verifierReponse("Londres");
 });
 
+boutonRecommencer.addEventListener("click", function () {
+  resultat.textContent = "";
+});
